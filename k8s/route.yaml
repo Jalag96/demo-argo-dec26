@@ -1,0 +1,11 @@
+apiVersion: route.openshift.io/v1                                         
+kind: Route                                                               
+metadata:                                                                 
+  name: jacob-nginx-demo                                                        
+  labels:                                                                 
+    app: jacob-nginx-demo                                                       
+spec:                                                                     
+  to:                                                                     
+    kind: Service                                                         
+    name: jacob-nginx-demo                                                      
+    weight: 100
